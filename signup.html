@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>Edugate</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+
+
+
+    <main>
+        <section>
+            <header>
+                <h2>Create New Account</h2>
+                <p>Please fill in the following information</p>
+            </header>
+
+            <form>
+
+                <fieldset>
+                    <legend>Basic Information</legend>
+
+                    <label>Full Name:</label>
+                    <input type="text" required>
+
+                    <label>Email:</label>
+                    <input type="email" required>
+
+                    <label>Password:</label>
+                    <input type="password" required>
+
+                    <label>Confirm Password:</label>
+                    <input type="password" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label>Gender:</label><br>
+                    <input type="radio" name="gender"> Male<br>
+                    <input type="radio" name="gender"> Female
+
+                    <br><br>
+
+                    <label>Phone Number:</label>
+                    <input type="text">
+                </fieldset>
+
+                <input type="submit" value="Sign Up">
+                <input type="reset" value="Reset">
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; Edugate</p>
+        <address>
+            <a href="about.html">More about us</a>
+        </address>
+    </footer>
+    <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
